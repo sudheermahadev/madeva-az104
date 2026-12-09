@@ -7,7 +7,7 @@ const renderPage = ({ envName, host, badgeColor, bannerText }) => `<!DOCTYPE htm
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Madeva — ${envName}</title>
+  <title>Hi Kanakesh :) Madeva — Production </title>
   <style>
     body {
       font-family: system-ui, -apple-system, sans-serif;
